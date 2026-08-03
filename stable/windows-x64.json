@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "product": "RadCamOBS OBS Plugin",
+  "platform": "windows-x64",
+  "channel": "stable",
+  "version": "0.4.2",
+  "minimumObs": "32.2.1",
+  "files": [
+    {
+      "path": "bin/64bit/mobilecam-obs.dll",
+      "url": "https://github.com/radwalls/RadCamOBS-Releases/releases/download/plugin-v0.4.2/mobilecam-obs.dll",
+      "sha256": "0d803908a5a8f7a65b56dd193806871716686b69c462832db03616b53fd32830",
+      "size": 334848
+    },
+    {
+      "path": "bin/64bit/radcamobs-updater.exe",
+      "url": "https://github.com/radwalls/RadCamOBS-Releases/releases/download/plugin-v0.4.2/radcamobs-updater.exe",
+      "sha256": "af2fcbaebd32fbc45f1bebae415517ae2defde2246df89192c954cc8fb576132",
+      "size": 126464
+    },
+    {
+      "path": "data/locale/en-US.ini",
+      "url": "https://github.com/radwalls/RadCamOBS-Releases/releases/download/plugin-v0.4.2/data-locale-en-US.ini",
+      "sha256": "7052465554ec363e655678d77dd05018583da467c0da4ea96835f464c615bcae",
+      "size": 495
+    }
+  ]
+}
